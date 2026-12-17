@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "note": "cw 服务器独立技能与药水档案。所有键名均映射至 bot_config.json 的 hid.keymap。",
+  "default_mode": "coexist",
+  "dual_attack_enabled": false,
+  "sub_attack_prob": 0.03,
+  "single_skill": {
+    "name": "普通攻击 (近战)",
+    "key": "attack",
+    "enabled": true,
+    "direction_mode": "unidirectional",
+    "reach_x": 78.0,
+    "behind_x": 0.0,
+    "reach_y_up": 55.0,
+    "reach_y_down": 0.0,
+    "cooldown_s": 0.48,
+    "cast_lock_ms": 220.0,
+    "cast_lock_jitter_pct": 20.0,
+    "min_targets": 1,
+    "allow_while_moving": false,
+    "hold_attack": false,
+    "hold_ms": 60.0
+  },
+  "sub_attack": {
+    "name": "sub_attack",
+    "key": "skill_1",
+    "enabled": true,
+    "direction_mode": "unidirectional",
+    "reach_x": 115.0,
+    "behind_x": 18.0,
+    "reach_y_up": 45.0,
+    "reach_y_down": 0.0,
+    "cooldown_s": 0.0,
+    "cast_lock_ms": 240.0,
+    "cast_lock_jitter_pct": 0.0,
+    "min_targets": 1,
+    "allow_while_moving": false,
+    "hold_attack": false,
+    "hold_ms": 38.0
+  },
+  "aoe_skill": {
+    "name": "primary_aoe",
+    "key": "skill_2",
+    "enabled": false,
+    "direction_mode": "unidirectional",
+    "reach_x": 230.0,
+    "behind_x": 70.0,
+    "reach_y_up": 85.0,
+    "reach_y_down": 55.0,
+    "cooldown_s": 1.2,
+    "cast_lock_ms": 320.0,
+    "cast_lock_jitter_pct": 0.0,
+    "min_targets": 3,
+    "allow_while_moving": false,
+    "hold_attack": false,
+    "hold_ms": 42.0
+  },
+  "secondary_aoe": {
+    "name": "secondary_aoe",
+    "key": "skill_2",
+    "enabled": false,
+    "direction_mode": "unidirectional",
+    "reach_x": 280.0,
+    "behind_x": 110.0,
+    "reach_y_up": 110.0,
+    "reach_y_down": 70.0,
+    "cooldown_s": 6.0,
+    "cast_lock_ms": 380.0,
+    "cast_lock_jitter_pct": 0.0,
+    "min_targets": 3,
+    "allow_while_moving": false,
+    "hold_attack": false,
+    "hold_ms": 45.0
+  },
+  "potions": {
+    "hp_pot_key": "hp_pot",
+    "mp_pot_key": "mp_pot",
+    "hp_pot_threshold": 55.0,
+    "mp_pot_threshold": 30.0,
+    "hp_cooldown_s": 1.1,
+    "mp_cooldown_s": 1.4,
+    "jitter_min_s": 0.08,
+    "jitter_max_s": 0.35,
+    "sit_heal_enabled": true,
+    "sit_heal_threshold": 20.0,
+    "sit_heal_target_pct": 99.0
+  },
+  "buffs": [
+    {
+      "name": "buff_1",
+      "key": "0x33",
+      "enabled": false,
+      "interval_s": 120.0,
+      "jitter_s": 5.0,
+      "cast_lock_ms": 250.0
+    },
+    {
+      "name": "buff_2",
+      "key": "0x34",
+      "enabled": false,
+      "interval_s": 120.0,
+      "jitter_s": 5.0,
+      "cast_lock_ms": 250.0
+    },
+    {
+      "name": "buff_3",
+      "key": "0x35",
+      "enabled": false,
+      "interval_s": 120.0,
+      "jitter_s": 5.0,
+      "cast_lock_ms": 250.0
+    },
+    {
+      "name": "buff_4",
+      "key": "0x36",
+      "enabled": false,
+      "interval_s": 120.0,
+      "jitter_s": 5.0,
+      "cast_lock_ms": 250.0
+    }
+  ]
+}

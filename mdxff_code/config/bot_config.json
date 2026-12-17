@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "mode": "development",
+  "capture": {
+    "type": "camera",
+    "index": 0,
+    "auto_index": true,
+    "backend": "dshow",
+    "fourcc": "YUY2",
+    "src_width": 1920,
+    "src_height": 1080,
+    "fps": 60,
+    "crop_left": 0,
+    "crop_top": 30,
+    "crop_right": 554,
+    "crop_bottom": 282,
+    "game_width": 1366,
+    "game_height": 768,
+    "normalize": true,
+    "grab_drain": 0,
+    "reconnect_after": 15
+  },
+  "hid": {
+    "type": "box",
+    "armed": false,
+    "vid": "C201",
+    "pid": "0004",
+    "port": 1,
+    "scan_first": true,
+    "dll_path": "vendor/msdk/msdk.dll",
+    "dll_latency_zero": true,
+    "game_width": 1920,
+    "game_height": 1080,
+    "keymap": {
+      "left": "0x25",
+      "up": "0x26",
+      "right": "0x27",
+      "down": "0x28",
+      "jump": "0x53",
+      "teleport": "0x46",
+      "attack": "0x44",
+      "skill_1": "0x41",
+      "skill_2": "0x58",
+      "pickup": "0x5A",
+      "hp_pot": "0x21",
+      "mp_pot": "0x22",
+      "sit": "0xBA"
+    }
+  },
+  "latency": {
+    "capture_latency_ms": 24.0,
+    "hid_key_latency_ms": 8.0,
+    "hid_mouse_latency_ms": 10.333,
+    "e2e_latency_ms": 133.4,
+    "measurement_method": "single_crouch_60fps",
+    "measured_at": "2026-12-16T12:59:02Z"
+  },
+  "paths": {
+    "map_dir": "assets/maps",
+    "map_index": "assets/map_names.json",
+    "ui_template": "assets/ui/1.bmp",
+    "ui_corner_template": "assets/ui/2.bmp",
+    "weights": "assets/weights/best.onnx",
+    "model_meta": "assets/weights/model_meta.json"
+  },
+  "rates": {
+    "capture_hz": 60,
+    "localization_hz": 30,
+    "main_hz": 30
+  },
+  "cw_server": {
+    "name": "cw",
+    "default_game_width": 1366,
+    "default_game_height": 768
+  },
+  "map_data": {
+    "maps_dir": "assets/maps",
+    "map_names_path": "assets/map_names.json",
+    "aliases_path": "config/map_ocr_aliases.json",
+    "ui_template_left": "assets/ui/1.bmp",
+    "ui_template_right": "assets/ui/2.bmp",
+    "anchor_origin": true,
+    "min_score": 0.55,
+    "ui_w": 221,
+    "ui_h": 160,
+    "ui_offsets": {
+      "canvas_l": 6,
+      "canvas_t": 72,
+      "canvas_r": -5,
+      "canvas_b": -14,
+      "icon_r": 43,
+      "icon_t": 27,
+      "icon_b": 58,
+      "title_x": 0,
+      "title_y": 0,
+      "title_w": 0,
+      "title_h": 0,
+      "canvas_x": 0,
+      "canvas_y": 0,
+      "canvas_w": 0,
+      "canvas_h": 0
+    }
+  },
+  "dot": {
+    "dot_score_min": 2.6,
+    "core_s_min": 150.0
+  },
+  "navigation": {
+    "physics_profile_path": "config/physics_profile.json",
+    "offset_seed": 104,
+    "offset_sanity_min": 80,
+    "offset_sanity_max": 130,
+    "enable_intra_portals": true
+  },
+  "vision": {
+    "weights_path": "assets/weights/best.onnx",
+    "meta_path": "assets/weights/model_meta.json",
+    "conf_threshold": 0.35,
+    "iou_threshold": 0.45,
+    "target_fps": 15,
+    "yolo_roi_interval_s": 0.0667,
+    "yolo_full_interval_s": 0.2,
+    "combat_roi_half_w": 500,
+    "combat_roi_up_h": 200,
+    "combat_roi_down_h": 100,
+    "enable_cv_bridge": false,
+    "cap_fps_30": true,
+    "show_box_labels": true,
+    "class_groups": {
+      "live_mobs": [
+        "mob",
+        "Snail",
+        "Blue Snail",
+        "Shroom",
+        "Red Snail",
+        "Stump",
+        "Slime",
+        "Orange Mushroom",
+        "Green Mushroom"
+      ],
+      "dying_mobs": [
+        "mob_dying"
+      ],
+      "drops": [
+        "drop",
+        "Red Potion",
+        "Orange Potion",
+        "White Potion",
+        "Blue Potion",
+        "Bronze Ore",
+        "Iron Ore",
+        "Mithril Ore",
+        "Adamantium Ore",
+        "Garnet Ore",
+        "Amethyst Ore",
+        "Aquamarine Ore",
+        "Emerald Ore",
+        "铜币 (1~49 金币)",
+        "金币 (50~99 金币)",
+        "钞票叠 (100~999 金币)",
+        "钱袋子 (1000+ 金币)",
+        "强化卷轴 100%",
+        "强化卷轴 10%",
+        "诅咒卷轴 10%",
+        "强化卷轴 60%"
+      ],
+      "player_left": [
+        "player_l",
+        "主角色_左"
+      ],
+      "player_center": [
+        "player_c",
+        "主角色_中"
+      ],
+      "player_right": [
+        "player_r",
+        "主角色_右"
+      ]
+    }
+  },
+  "combat": {
+    "skills_profile_path": "config/skills_profile.json",
+    "mode": "coexist",
+    "sweeps": 0,
+    "auto_combat": true
+  },
+  "status_bar": {
+    "roi_norm": [
+      0.2,
+      0.91,
+      0.6,
+      0.09
+    ],
+    "hp_sub_norm": [
+      0.2817,
+      0.7536,
+      0.1268,
+      0.2029
+    ],
+    "mp_sub_norm": [
+      0.4134,
+      0.7536,
+      0.1268,
+      0.2029
+    ],
+    "ocr_sub_norm": [
+      0.2707,
+      0.5072,
+      0.4207,
+      0.27
+    ],
+    "sample_hz": 5.0,
+    "ocr_interval_s": 2.0
+  }
+}

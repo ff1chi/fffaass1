@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "note": "独立地图名 OCR 纠错别名与罗马数字映射表。空表表示仅启用通用规则。",
+  "aliases": {},
+  "roman": {
+    "i": "1",
+    "ii": "2",
+    "iii": "3",
+    "iv": "4",
+    "v": "5",
+    "vi": "6",
+    "vii": "7",
+    "viii": "8",
+    "ix": "9"
+  },
+  "street_aliases": {},
+  "note_roman": "roman 表将常见罗马数字（归一化后）映射为数字串；map_reader.normalize_name 会同步归并 1/l/|/! 等形近字。"
+}

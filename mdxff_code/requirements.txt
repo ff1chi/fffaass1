@@ -1,0 +1,6 @@
+# M1B 及全工程运行依赖清单
+numpy>=2.1
+opencv-python>=4.12
+onnxruntime>=1.20
+rapidocr-onnxruntime==1.4.4
+typing_extensions
